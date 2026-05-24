@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mera chidiyaghar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            text-align: center;
+            padding: 30px;
+        }
+        #chidiyaghar {
+            margin: 16px auto;
+            width: 300px;
+            padding: 12px;
+            border: 2px solid #c11919;
+            
+            background-color: #ff0000;
+            border-radius: 10px;
+        }
+        .bhaag {
+            margin: 6px 0;
+            font-size: 18px;
+            padding: 30px, 20px;
+            border-radius: 6px;
+            text-align: left;
+            border: 1px solid #000000;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 20px;
+            border: none;
+            background: #e01a1a;
+            color: rgb(54, 137, 29);
+            
+        }
+        h1
+        {
+            color: #bd1111;
+        }
+    </style>
+</head>
+<body>
+    <h1>mera chidiyaghar</h1>
+    <p>aapka suagat hai mere chidiyaghar  mein</p>
+
+    <div id="chidiyaghar">
+        <div class="bhaag">bhaag 1:<span id="bhaag1"></span></div>
+        <div class="bhaag">bhaag 2:<span id="bhaag2"></span></div>
+        <div class="bhaag">bhaag 3:<span id="bhaag3"></span></div>
+        <div class="bhaag"></div>saare vastu:<span id="saarejaanwar"></span></div>
+
+        <br>
+
+        <button onclick="merajaanvar()">chidiyaghar ko kholo</button>
+        <p id="chidiyaghar_ka_dhaayn"></p>
+
+        <script>
+            function merajaanvar(){
+                document.getElementById("bhaag1").innerHTML = "jalpari";
+                document.getElementById("bhaag2").innerHTML = "hathi";
+                document.getElementById("bhaag3").innerHTML = "gadha";
+                document.getElementById("saarejaanwar").innerHTML = "3";
+                document.getElementById("chidiyaghar").style.backgroundColor = "lightblue";
+                document.getElementById("chidiyaghar").style.color = "darkblue";
+                document.getElementById("chidiyaghar_ka_dhaayn").innerHTML = "chidiyaghar khul gaya hai!";
+            }
+        </script>
+
+    </div>
+
+</body>
+</html>
